@@ -1,0 +1,95 @@
+/* Divider */
+
+.divider{
+    width:460px;
+    display:flex;
+    align-items:center;
+    margin:35px 0;
+}
+
+.divider::before,
+.divider::after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:#d1d7dc;
+}
+
+.divider span{
+    margin:0 15px;
+    color:#6a6f73;
+    font-size:15px;
+}
+
+/* Social Icons */
+
+.social-icons{
+    width:460px;
+
+    display:flex;
+    justify-content:center;
+    gap:22px;
+
+    margin-bottom:40px;
+}
+
+.icon{
+    width:58px;
+    height:58px;
+
+    border:1px solid #5624d0;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    cursor:pointer;
+}
+
+.icon img{
+    width:30px;
+}
+
+/* Sign Up Box */
+
+.signup-box{
+    width:460px;
+    background:#f7f9fa;
+
+    text-align:center;
+
+    padding:22px;
+
+    border:1px solid #d1d7dc;
+}
+
+.signup-box p{
+    font-size:17px;
+}
+
+.signup-box a{
+    color:#5624d0;
+    font-weight:bold;
+}
+
+/* Organization */
+
+.organization{
+    width:460px;
+
+    background:#f7f9fa;
+
+    border-left:1px solid #d1d7dc;
+    border-right:1px solid #d1d7dc;
+    border-bottom:1px solid #d1d7dc;
+
+    text-align:center;
+
+    padding:22px;
+}
+
+.organization a{
+    color:#5624d0;
+    font-weight:bold;
+    font-size:18px;
+}

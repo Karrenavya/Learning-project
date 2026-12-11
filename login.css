@@ -1,0 +1,96 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#ffffff;
+}
+
+.login-container{
+    width:100%;
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    padding:40px 80px;
+}
+
+/* Left Side */
+
+.left-side{
+    width:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.left-side img{
+    width:90%;
+    max-width:620px;
+}
+
+/* Right Side */
+
+.right-side{
+    width:50%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.right-side h1{
+    width:460px;
+    font-size:48px;
+    font-weight:700;
+    color:#1c1d1f;
+    text-align:center;
+    line-height:1.15;
+    margin-bottom:35px;
+}
+
+/* Form */
+
+form{
+    width:460px;
+}
+
+form input{
+    width:100%;
+    height:66px;
+    padding:0 18px;
+
+    border:1px solid #c0c4d1;
+    outline:none;
+
+    font-size:17px;
+    margin-bottom:18px;
+}
+
+form input:focus{
+    border:2px solid #5624d0;
+}
+
+form button{
+    width:100%;
+    height:56px;
+
+    border:none;
+    cursor:pointer;
+
+    background:#a435f0;
+    color:#fff;
+
+    font-size:18px;
+    font-weight:700;
+
+    transition:.3s;
+}
+
+form button:hover{
+    background:#8710d8;
+}
